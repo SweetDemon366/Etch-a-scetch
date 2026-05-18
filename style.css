@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
+body {
+    font-family: "Press Start 2P";
+}
+
 #header {
     display: flex;
     justify-content: center;
@@ -22,7 +26,17 @@
     padding: 40px 60px;
 }
 
-#content #scetchContainer {
+input {
+    font-family: "Press Start 2P";
+}
+
+button {
+    font-family: "Press Start 2P";
+}
+
+
+
+#content #sketchContainer {
     display: grid;
     width: 500px;
     height: 500px;
