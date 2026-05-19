@@ -1,44 +1,129 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    font-family: "Press Start 2P";
-}
-
-#header {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 30px;
-}
-
-#header #text {
-    font-size: 80px;
-    font-family: "Press Start 2P";
-}
-
-#content {
-    display: flex;
-}
-
-#content #tools {
     display: flex;
     flex-direction: column;
-    padding: 40px 60px;
-}
-
-input {
     font-family: "Press Start 2P";
+    background-color: #282828;
+    height: 100vh;
 }
 
 button {
     font-family: "Press Start 2P";
+    padding: 20px 10px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 5px 5px 3px 0px rgba(0, 0, 0, 0.15);
 }
 
+#header {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: center;
+    padding: 25px 0;
+    background-color: #101010;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
+}
 
+#header .text {
+    font-size: 80px;
+    font-family: "Press Start 2P";
+}
+
+#headerContainer {
+    padding: 10px 60px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #686868;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
+}
+
+#content {
+    display: flex;
+    flex: 1;
+}
+
+#tools {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    padding: 40px 40px;
+    margin-right: 300px;
+    background-color: #383838;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
+}
+
+#textContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 30px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #686868;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
+}
+
+#colorPicker {
+    width: 100px;
+    height: 100px;
+    border: none;
+    margin: 10px;
+}
+
+.grid {
+    flex: 1 1 calc(50% - 5px);
+}
+
+#gridContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #686868;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
+}
+
+#modeContainer {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #686868;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
+}
+
+.active {
+    background-color: orangered;
+}
+
+#sketch {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    border-radius: 60px;
+    padding: 60px;
+    background-color: #686868;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
+}
 
 #content #sketchContainer {
     display: grid;
     width: 500px;
     height: 500px;
-    border: 2px solid;
+    box-shadow: 5px 5px 10px 10px rgba(0, 0, 0, 0.15);
 };

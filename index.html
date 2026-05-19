@@ -9,20 +9,38 @@
 </head>
 <body>
     <div id="header">
-        <div id="text">Etch-a-sketch</div>
+        <div id="headerContainer">
+            <div class="text">Etch-a-sketch</div>
+        </div>
     </div>
 
     <div id="content">
         <div id="tools">
-            <div id="gridContainer">
+
+            <div id="textContainer">
+                <p>Grid Size</p>
                 <p id="gridSize"></p>
-                <input type="number" name="Enter grid size"/>
-                <button class="btn" id="btn">Set</button>
-                <p id="error"></p>
+            </div>
+
+            <input id="colorPicker" type="color">
+            
+            <div id="gridContainer">
+                    <button class="grid active" data-size="16">16x16</button>
+                    <button class="grid" data-size="32">32x32</button>
+                    <button class="grid" data-size="64">64x64</button>
+                    <button class="grid" data-size="128">128x128</button>
+            </div>
+
+            <div id="modeContainer">
+                <button id="colorModeBtn" class="modeBtn active">Color</button>
+                <button id="rainbowModeBtn" class="modeBtn">Rainbow</button>
+                <button id="opacityModeBtn" class="modeBtn">Opacity</button>
             </div>
         </div>
 
-        <div id="sketchContainer"></div>
+        <div id="sketch">
+            <div id="sketchContainer"></div>
+        </div>
     </div>
     
     <script src="script.js" defer></script>
